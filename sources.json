@@ -3,9 +3,12 @@
   "sources": [
     "https://algocode.ru/standings_data/c_fall_2026/",
     "https://algocode.ru/standings_data/c_fall_2026_sam/",
-    "https://algocode.ru/standings/bp_2026/",
+    "https://algocode.ru/standings_data/bp_2026/",
     "https://algocode.ru/standings_data/b_fall_2026/",
-    "https://algocode.ru/standings/ap_2026_fall/",
-    "https://algocode.ru/standings/a_2026/"
+    "https://algocode.ru/standings_data/ap_2026_fall/",
+    "https://algocode.ru/standings_data/a_2026/",
+    "https://algocode.ru/standings_data/a_distur_2026/",
+    "https://algocode.ru/standings_data/ap_distur_2026_fall/",
+    "https://algocode.ru/standings_data/region2026/"
   ]
 }
