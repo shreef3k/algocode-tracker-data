@@ -21,15 +21,15 @@
     },
     {
       "url": "https://algocode.ru/standings_data/a_distur_2026/",
-      "displayName": "Дистанционный тур — А"
+      "displayName": "Дистур A"
     },
     {
       "url": "https://algocode.ru/standings_data/ap_distur_2026_fall/",
-      "displayName": "Дистанционный тур — АП"
+      "displayName": "Дистур A'"
     },
     {
       "url": "https://algocode.ru/standings_data/region2026/",
-      "displayName": "Региональный этап"
+      "displayName": "Регион"
     }
   ]
 }
