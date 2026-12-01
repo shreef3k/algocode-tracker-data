@@ -25,18 +25,18 @@
     },
     {
       "url": "https://algocode.ru/standings_data/a_distur_2026/",
-      "parallelName": "Дистур A",
-      "displayName": "Дистур A"
+      "parallelName": "Distour A",
+      "displayName": "Distour A"
     },
     {
       "url": "https://algocode.ru/standings_data/ap_distur_2026_fall/",
-      "parallelName": "Дистур A'",
-      "displayName": "Дистур A'"
+      "parallelName": "Distour A'",
+      "displayName": "Distour A'"
     },
     {
       "url": "https://algocode.ru/standings_data/region2026/",
-      "parallelName": "Регион",
-      "displayName": "Регион"
+      "parallelName": "Region",
+      "displayName": "Region"
     }
   ]
 }
