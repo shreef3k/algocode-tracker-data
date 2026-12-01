@@ -9,6 +9,7 @@
     },
     {
       "url": "https://algocode.ru/standings_data/bp_2026/",
+      "parallelName": "B'",
       "displayName": "B'"
     },
     {
@@ -16,6 +17,7 @@
     },
     {
       "url": "https://algocode.ru/standings_data/ap_2026_fall/",
+      "parallelName": "A'",
       "displayName": "A'"
     },
     {
@@ -23,14 +25,17 @@
     },
     {
       "url": "https://algocode.ru/standings_data/a_distur_2026/",
+      "parallelName": "Дистур A",
       "displayName": "Дистур A"
     },
     {
       "url": "https://algocode.ru/standings_data/ap_distur_2026_fall/",
+      "parallelName": "Дистур A'",
       "displayName": "Дистур A'"
     },
     {
       "url": "https://algocode.ru/standings_data/region2026/",
+      "parallelName": "Регион",
       "displayName": "Регион"
     }
   ]
