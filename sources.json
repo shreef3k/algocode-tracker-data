@@ -1,5 +1,9 @@
 {
   "schemaVersion": 1,
+  "supportedVersions": [
+    "2.1.0",
+    "3.0.0"
+  ],
   "sources": [
     {
       "url": "https://algocode.ru/standings_data/c_fall_2026_sam/"
